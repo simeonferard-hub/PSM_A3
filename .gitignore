@@ -1,0 +1,10 @@
+cmake-build-debug/
+cmake-build-release/
+build/
+build-cov/
+.idea/
+*.gcda
+*.gcno
+*.info
+*.exe
+.DS_Store
